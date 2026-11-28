@@ -1,7 +1,8 @@
 ---
 title: How I Reset a RHEL Password Using GRUB
-date: 2026-10-08 17:00:00 +0800
+date: 2026-10-08 
 categories: [Linux, RHEL]
+image: assets/img/SP_RHEL1_2x.png
 tags: [rhel, linux, grub, password-reset, system-administration]
 description: A practical guide to resetting a forgotten RHEL root password using GRUB and rd.break.
 ---
